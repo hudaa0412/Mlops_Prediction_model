@@ -11,4 +11,7 @@ lightgbm
 flaml
 dvc
 loguru
+ipykernel
+seaborn
+
 
